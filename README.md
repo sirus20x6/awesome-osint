@@ -6,7 +6,7 @@ A curated list of amazingly awesome open source intelligence tools and resources
 [Open-source intelligence (OSINT)](https://en.wikipedia.org/wiki/Open-source_intelligence) is intelligence collected from publicly available sources.
 In the intelligence community (IC), the term "open" refers to overt, publicly available sources (as opposed to covert or clandestine sources). 
 
-This list is to help all of those who are into Cyber Threat Intellience (CTI), threat hunting, or OSINT. From beginners to advanced. 
+This list is to help all of those who are into Cyber Threat Intelligence (CTI), threat hunting, or OSINT. From beginners to advanced. 
 
 Happy hacking and hunting 🧙‍♂️
 
@@ -682,7 +682,7 @@ algorithms, knowledgebase and AI technology.
 * <img src="https://www.google.com/s2/favicons?domain=www.idcrawl.com&sz=16" width="16" height="16"> [IDCrawl](https://www.idcrawl.com/username) - Search for a username in popular social networks.
 * <img src="https://www.google.com/s2/favicons?domain=github.com&sz=16" width="16" height="16"> [Maigret](https://github.com/soxoj/maigret) - Collect a dossier on a person by username.
 * <img src="https://www.google.com/s2/favicons?domain=www.namechk.com&sz=16" width="16" height="16"> [Name Chk](https://www.namechk.com) - Check over 30 domains and more than 90 social media account platforms.
-* <img src="https://www.google.com/s2/favicons?domain=namecheckup.com&sz=16" width="16" height="16"> [Name Checkup](https://namecheckup.com) - is a search tool that allows you to check the avilability of a givrn username from all over the social media. Inaddition it also sllows you to check the avilability of a given domain name.
+* <img src="https://www.google.com/s2/favicons?domain=namecheckup.com&sz=16" width="16" height="16"> [Name Checkup](https://namecheckup.com) - is a search tool that allows you to check the availability of a given username from all over the social media. In addition it also allows you to check the availability of a given domain name.
 * <img src="https://www.google.com/s2/favicons?domain=github.com&sz=16" width="16" height="16"> [NexFil](https://github.com/thewhiteh4t/nexfil) - checks username from almost all social network sites.
 * <img src="https://www.google.com/s2/favicons?domain=github.com&sz=16" width="16" height="16"> [Seekr](https://github.com/seekr-osint/seekr) A multi-purpose all in one toolkit for gathering and managing OSINT-Data with a neat web-interface. Can be used for note taking and username checking.
 * <img src="https://www.google.com/s2/favicons?domain=github.com&sz=16" width="16" height="16"> [Sherlock](https://github.com/sherlock-project/sherlock) - Search for a username in multiple platforms/websites.
@@ -824,7 +824,7 @@ algorithms, knowledgebase and AI technology.
 * <img src="https://www.google.com/s2/favicons?domain=www.newswise.com&sz=16" width="16" height="16"> [Newswise](https://www.newswise.com) - News service connecting journalists with expert sources at universities and research institutions for media inquiries.
 * <img src="https://www.google.com/s2/favicons?domain=oedci.uspto.gov&sz=16" width="16" height="16"> [Patent Attorneys/Agent Search](https://oedci.uspto.gov/OEDCI/) - Official listing of U.S. attorneys qualified to represent individuals in U.S. patent office proceedings.
 * [PRNewswire](https://prnmedia.prnewswire.com) - Press release distribution and media monitoring service with searchable archives.
-* <img src="https://www.google.com/s2/favicons?domain=www.researcherid.com&sz=16" width="16" height="16"> [ReseacherID](https://www.researcherid.com) - Web of Science researcher identification system linking authors to their scholarly publications and citation records.
+* <img src="https://www.google.com/s2/favicons?domain=www.researcherid.com&sz=16" width="16" height="16"> [ResearcherID](https://www.researcherid.com) - Web of Science researcher identification system linking authors to their scholarly publications and citation records.
 * [SheSource](https://www.shesource.org) - Database of female experts available for media commentary across policy and technical topics.
 * <img src="https://www.google.com/s2/favicons?domain=www.sources.com&sz=16" width="16" height="16"> [Sources](https://www.sources.com) - Canadian media directory listing expert sources, spokespersons, and organizations available for journalist inquiries.
 * <img src="https://www.google.com/s2/favicons?domain=trexpertwitness.com&sz=16" width="16" height="16"> [TRExpertWitness](https://trexpertwitness.com) - Searchable directory of expert witnesses for litigation, organized by area of technical or professional expertise.
@@ -923,6 +923,7 @@ algorithms, knowledgebase and AI technology.
 
 * <img src="https://www.google.com/s2/favicons?domain=db.aa419.org&sz=16" width="16" height="16"> [aa419 Fake Sites Database](https://db.aa419.org/fakebankslist.php) - The site lists fraudulent websites, such as fake banks and online scams, identified by the Artists Against 419 community.
 * <img src="https://www.google.com/s2/favicons?domain=www.accuranker.com&sz=16" width="16" height="16"> [Accuranker](https://www.accuranker.com) - Enterprise rank tracking tool monitoring search engine keyword positions with daily updates and SERP feature analysis.
+* <img src="https://www.google.com/s2/favicons?domain=activedns.net&sz=16" width="16" height="16"> [ActiveDNS](https://activedns.net) - Free DNS search to find domains by wildcard, IP/CIDR (reverse IP) or ASN, plus free monthly domain lists. No account needed.
 * [ahrefs](https://ahrefs.com) - A tool for backlink research, organic traffic research, keyword research, content marketing & more.
 * <img src="https://www.google.com/s2/favicons?domain=tenantresolution.pingcastle.com&sz=16" width="16" height="16"> [Azure Tenant Resolution by PingCastle](https://tenantresolution.pingcastle.com) - Search for Azure Tenant using its domain name or its ID
 * [Bgpview.io](https://bgpview.io) - The website bgpview.io allows you to look up detailed information about ASNs, IPs, and BGP routes on the internet.
@@ -964,7 +965,7 @@ algorithms, knowledgebase and AI technology.
 * <img src="https://www.google.com/s2/favicons?domain=intodns.ai&sz=16" width="16" height="16"> [IntoDNS.ai](https://intodns.ai) - AI-powered DNS and email security scanner with SPF, DKIM, DMARC, DNSSEC checks and fix suggestions.
 * <img src="https://www.google.com/s2/favicons?domain=ip2geolocation.com&sz=16" width="16" height="16"> [IP 2 Geolocation](https://ip2geolocation.com) - Converts IP addresses to approximate geographic locations including country, city, and coordinates.
 * <img src="https://www.google.com/s2/favicons?domain=www.ip2location.com&sz=16" width="16" height="16"> [IP2Location](https://www.ip2location.com/demo) - A comprehensive IP intelligence database and API for accurate geolocation, ASN mapping, and VPN/Tor/Proxy detection.
-* <img src="https://www.google.com/s2/favicons?domain=db-ip.com&sz=16" width="16" height="16"> [IP Geolocation API DB-IP](https://db-ip.com) - Pprovides IP geolocation and intelligence.
+* <img src="https://www.google.com/s2/favicons?domain=db-ip.com&sz=16" width="16" height="16"> [IP Geolocation API DB-IP](https://db-ip.com) - Provides IP geolocation and intelligence.
 * <img src="https://www.google.com/s2/favicons?domain=ip2geo.dev&sz=16" width="16" height="16"> [ip2geo.dev](https://ip2geo.dev) - IP geolocation API providing city, country, timezone, ASN, and currency data from IP addresses.
 * <img src="https://www.google.com/s2/favicons?domain=www.iplocation.net&sz=16" width="16" height="16"> [IP Location](https://www.iplocation.net) - is used for mapping of an IP address or MAC address to the real-world geographic location of an Internet-connected computing or a mobile device.
 * <img src="https://www.google.com/s2/favicons?domain=iplocation.io&sz=16" width="16" height="16"> [IP Location.io](https://iplocation.io) - IPLocation.io allows you to check the location of an IP for free
