@@ -1195,6 +1195,7 @@ algorithms, knowledgebase and AI technology.
 * <img src="https://www.google.com/s2/favicons?domain=github.com&sz=16" width="16" height="16"> [Aleph](https://github.com/Belluxx/Aleph) - Download satellite imagery, Street View photos, 3D models, buildings and elevation for any area or point on Earth. No API keys required.
 * <img src="https://www.google.com/s2/favicons?domain=apify.com&sz=16" width="16" height="16"> [Apify's Google Maps Scraper](https://apify.com/compass/crawler-google-places) - Apify actor that scrapes Google Maps business data including contacts, reviews, and geolocation details.
 * <img src="https://www.google.com/s2/favicons?domain=livingatlas.arcgis.com&sz=16" width="16" height="16"> [ArcGIS](https://livingatlas.arcgis.com/en/browse/) - Esri's curated collection of geographic data, maps, and imagery layers for spatial analysis and visualization.
+* <img src="https://www.google.com/s2/favicons?domain=github.com&sz=16" width="16" height="16"> [Astrid Deck](https://github.com/ankurCES/astrid-os) - See in 3D how the survey unfolded instead of reading rows in a spreadsheet - WiGLE CSV files.
 * <img src="https://www.google.com/s2/favicons?domain=atlas.co&sz=16" width="16" height="16"> [Atlas](https://atlas.co) - Browser-based collaborative GIS platform for teams to create, share, and analyze interactive maps together.
 * <img src="https://www.google.com/s2/favicons?domain=map.baidu.com&sz=16" width="16" height="16"> [Baidu Maps](https://map.baidu.com/) - Chinese mapping service by Baidu offering street maps, satellite imagery, and local business search in China.
 * <img src="https://www.google.com/s2/favicons?domain=batchgeo.com&sz=16" width="16" height="16"> [Batchgeo](https://batchgeo.com) - Simple tool that geocodes spreadsheet data and plots multiple locations on an interactive Google Map.
@@ -1632,7 +1633,7 @@ algorithms, knowledgebase and AI technology.
 
 ## Agentic and LLM OSINT Tools
 
-* List your Agentic and LLM OSINT tools here
+* <img src="https://www.google.com/s2/favicons?domain=actualarmor.com&sz=16" width="16" height="16"> [Actual Armor](https://actualarmor.com/solutions/) - AI agents that check domains, look-alike domains, companies, claims and posts against public sources and link the source of every finding. Web UI and MCP server. Account required: welcome credit, then pay per run.
 
 ## Maritime
 
